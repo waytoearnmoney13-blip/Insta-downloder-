@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InstaDownloader - Download Instagram Videos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Instagram Video Downloader</h1>
+<p>Download Reels, Videos, and Photos easily</p>
+</header>
+
+<div class="container">
+<input type="text" id="instaLink" placeholder="Paste Instagram Video Link Here">
+<button onclick="downloadVideo()">Download</button>
+
+<div id="result"></div>
+</div>
+
+<footer>
+<p>© 2026 InstaDownloader</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+body{
+font-family: Arial, sans-serif;
+background:#f4f4f4;
+text-align:center;
+margin:0;
+}
+
+header{
+background:#e1306c;
+color:white;
+padding:30px;
+}
+
+.container{
+margin-top:50px;
+}
+
+input{
+width:60%;
+padding:12px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+padding:12px 25px;
+background:#e1306c;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#c72b60;
+}
+
+#result{
+margin-top:30px;
+}
+
+footer{
+margin-top:100px;
+padding:20px;
+background:#222;
+color:white;
+}function downloadVideo(){
+
+let link = document.getElementById("instaLink").value;
+
+if(link == ""){
+alert("Please paste Instagram link");
+return;
+}
+
+document.getElementById("result").innerHTML =
+"<p>Processing... Connect this with backend API.</p>";
+
+}
